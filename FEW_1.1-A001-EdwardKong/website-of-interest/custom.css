@@ -1,0 +1,377 @@
+
+:root {
+  --f1-red: #e10600;
+  --f1-black: #15151e;
+  --f1-dark: #24242e;
+  --f1-white: #ffffff;
+  --f1-grey: #f1f1f1;
+  --f1-silver: #b8b8c0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--f1-white);
+  color: var(--f1-black);
+}
+
+h1, h2, h3 {
+  font-weight: 800;
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+.section-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  font-style: italic;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.section-description {
+  max-width: 750px;
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: var(--f1-red);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.site-header {
+  background: var(--f1-black);
+  border-bottom: 4px solid var(--f1-red);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.brand-link {
+  color: var(--f1-white);
+  font-size: 1.6rem;
+  font-weight: 900;
+  font-style: italic;
+  text-decoration: none;
+}
+
+.brand-link:hover {
+  color: #ff4545;
+}
+
+.navbar .nav-link {
+  color: var(--f1-white);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.navbar .nav-link:hover {
+  color: #ff4545;
+}
+
+.hero-section {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  color: var(--f1-white);
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(15, 15, 22, 0.95),
+      rgba(15, 15, 22, 0.65),
+      rgba(15, 15, 22, 0.2)
+    ),
+    url("Scuderia Horsari F1 SF90 Formula 1 Season 2019 3D model, OpticalDreamSoft.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-copy {
+  max-width: 650px;
+  padding: 60px 0;
+}
+
+.hero-section h1 {
+  font-size: clamp(3.5rem, 8vw, 7rem);
+  font-style: italic;
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -3px;
+  margin-bottom: 25px;
+}
+
+.hero-description {
+  font-size: 1.15rem;
+  max-width: 500px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.hero-section .eyebrow,
+.technology-section .eyebrow {
+  color: #ff4545;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-weight: 700;
+  margin: 4px 4px 4px 0;
+}
+
+.btn-racing {
+  background: var(--f1-red);
+  color: var(--f1-white);
+  border: 2px solid var(--f1-red);
+}
+
+.btn-racing:hover {
+  background: #b30500;
+  border-color: #b30500;
+  color: var(--f1-white);
+}
+
+.stats-section {
+  background: var(--f1-red);
+  color: var(--f1-white);
+}
+
+.stats-section h2 {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  font-style: italic;
+  margin-bottom: 5px;
+}
+
+.stats-section p {
+  margin: 0;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.teams-section {
+  background: var(--f1-grey);
+}
+
+.team-card {
+  background: var(--f1-white);
+  border-radius: 12px;
+  overflow: hidden;
+  border-bottom: 5px solid var(--f1-red);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.team-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.team-card h3 {
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+.ferrari {
+  border-bottom-color: #e10600;
+}
+
+.mclaren {
+  border-bottom-color: #ff8000;
+}
+
+.redbull {
+  border-bottom-color: #263b80;
+}
+
+.technology-section {
+  background: var(--f1-black);
+  color: var(--f1-white);
+}
+
+.technology-image {
+  width: 100%;
+  border-radius: 12px;
+  border-bottom: 5px solid var(--f1-red);
+}
+
+.tech-item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #44444e;
+}
+
+.tech-number {
+  font-size: 2rem;
+  font-weight: 900;
+  font-style: italic;
+  color: #ff4545;
+}
+
+.tech-item p {
+  color: var(--f1-silver);
+  margin-bottom: 0;
+}
+
+.weekend-section {
+  background: var(--f1-white);
+}
+
+.race-card {
+  background: var(--f1-grey);
+  padding: 30px;
+  border-top: 5px solid var(--f1-red);
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.race-card:hover {
+  transform: translateY(-5px);
+}
+
+.race-day {
+  background: var(--f1-red);
+  color: var(--f1-white);
+  padding: 6px 14px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  border-radius: 3px;
+}
+
+.race-number {
+  font-size: 4.5rem;
+  font-weight: 900;
+  font-style: italic;
+  color: #d0d0d5;
+  line-height: 1.4;
+}
+
+.strategy-section {
+  background: var(--f1-grey);
+}
+
+.strategy-item {
+  border-left: 4px solid var(--f1-red);
+  padding-left: 20px;
+  margin-top: 25px;
+}
+
+.strategy-item h3 {
+  font-size: 1.3rem;
+}
+
+.strategy-image {
+  width: 100%;
+  min-height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.history-section {
+  background: var(--f1-red);
+  color: var(--f1-white);
+}
+
+.history-section .eyebrow {
+  color: var(--f1-white);
+}
+
+.history-year {
+  font-size: clamp(5rem, 15vw, 10rem);
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1.2;
+}
+
+.history-description {
+  max-width: 700px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.site-footer {
+  background: var(--f1-black);
+  color: var(--f1-white);
+  border-top: 4px solid var(--f1-red);
+}
+
+.site-footer a {
+  color: var(--f1-white);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: #ff4545;
+}
+
+.site-footer p {
+  color: var(--f1-silver);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+
+  .hero-section {
+    min-height: 550px;
+    background-position: 60% center;
+  }
+
+  .hero-section h1 {
+    letter-spacing: -1px;
+  }
+
+  .hero-copy {
+    padding: 40px 0;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .team-card img {
+    height: 200px;
+  }
+
+  .strategy-image {
+    min-height: 250px;
+  }
+
+  .stats-section p {
+    font-size: 0.65rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none;
+  }
+}
+
