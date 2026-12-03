@@ -1,11 +1,10 @@
-
 :root {
   --f1-red: #e10600;
-  --f1-black: #15151e;
-  --f1-dark: #24242e;
-  --f1-white: #ffffff;
-  --f1-grey: #f1f1f1;
-  --f1-silver: #b8b8c0;
+  --f1-black: #0d0d12;
+  --f1-dark: #181820;
+  --f1-grey: #24242e;
+  --f1-silver: #a0a0ad;
+  --f1-text: #d1d1db;
 }
 
 html {
@@ -15,12 +14,13 @@ html {
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
-  background: var(--f1-white);
-  color: var(--f1-black);
+  background: var(--f1-black);
+  color: var(--f1-silver);
 }
 
 h1, h2, h3 {
   font-weight: 800;
+  color: var(--f1-text);
 }
 
 section {
@@ -38,10 +38,11 @@ section {
 .section-description {
   max-width: 750px;
   margin-bottom: 30px;
+  color: var(--f1-silver);
 }
 
 .eyebrow {
-  color: var(--f1-red);
+  color: #ff4545;
   font-size: 0.8rem;
   font-weight: 800;
   letter-spacing: 3px;
@@ -57,7 +58,7 @@ section {
 }
 
 .brand-link {
-  color: var(--f1-white);
+  color: var(--f1-text);
   font-size: 1.6rem;
   font-weight: 900;
   font-style: italic;
@@ -69,13 +70,14 @@ section {
 }
 
 .navbar .nav-link {
-  color: var(--f1-white);
+  color: var(--f1-text);
   font-size: 0.9rem;
   font-weight: 600;
   transition: color 0.3s;
 }
 
-.navbar .nav-link:hover {
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
   color: #ff4545;
 }
 
@@ -83,16 +85,16 @@ section {
   min-height: 650px;
   display: flex;
   align-items: center;
-  color: var(--f1-white);
+  color: var(--f1-text);
 
   background:
     linear-gradient(
       90deg,
-      rgba(15, 15, 22, 0.95),
-      rgba(15, 15, 22, 0.65),
-      rgba(15, 15, 22, 0.2)
+      rgba(13, 13, 18, 0.98),
+      rgba(13, 13, 18, 0.70),
+      rgba(13, 13, 18, 0.25)
     ),
-    url("Scuderia Horsari F1 SF90 Formula 1 Season 2019 3D model, OpticalDreamSoft.jpg");
+    url("F1car.jpg");
 
   background-size: cover;
   background-position: center;
@@ -117,6 +119,7 @@ section {
   max-width: 500px;
   line-height: 1.8;
   margin-bottom: 30px;
+  color: var(--f1-text);
 }
 
 .hero-section .eyebrow,
@@ -129,23 +132,28 @@ section {
   border-radius: 4px;
   font-weight: 700;
   margin: 4px 4px 4px 0;
+  transition: all 0.3s ease;
 }
 
 .btn-racing {
   background: var(--f1-red);
-  color: var(--f1-white);
+  color: var(--f1-text);
   border: 2px solid var(--f1-red);
 }
 
 .btn-racing:hover {
   background: #b30500;
   border-color: #b30500;
-  color: var(--f1-white);
+  color: var(--f1-text);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 20px rgba(225, 6, 0, 0.3);
 }
 
 .stats-section {
-  background: var(--f1-red);
-  color: var(--f1-white);
+  background: #900400;
+  color: var(--f1-text);
+  border-top: 3px solid var(--f1-red);
+  border-bottom: 3px solid var(--f1-red);
 }
 
 .stats-section h2 {
@@ -163,21 +171,23 @@ section {
 }
 
 .teams-section {
-  background: var(--f1-grey);
+  background: var(--f1-black);
 }
 
 .team-card {
-  background: var(--f1-white);
+  background: var(--f1-dark);
+  color: var(--f1-silver);
   border-radius: 12px;
   overflow: hidden;
+  border: 1px solid #30303a;
   border-bottom: 5px solid var(--f1-red);
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
   transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .team-card:hover {
   transform: translateY(-8px);
-  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 12px 25px rgba(225, 6, 0, 0.2);
 }
 
 .team-card img {
@@ -187,8 +197,13 @@ section {
 }
 
 .team-card h3 {
+  color: var(--f1-text);
   font-style: italic;
   text-transform: uppercase;
+}
+
+.team-card p {
+  color: var(--f1-silver);
 }
 
 .ferrari {
@@ -203,9 +218,21 @@ section {
   border-bottom-color: #263b80;
 }
 
+.ferrari:hover {
+  box-shadow: 0 12px 25px rgba(225, 6, 0, 0.25);
+}
+
+.mclaren:hover {
+  box-shadow: 0 12px 25px rgba(255, 128, 0, 0.25);
+}
+
+.redbull:hover {
+  box-shadow: 0 12px 25px rgba(38, 59, 128, 0.4);
+}
+
 .technology-section {
-  background: var(--f1-black);
-  color: var(--f1-white);
+  background: #111118;
+  color: var(--f1-text);
 }
 
 .technology-image {
@@ -218,7 +245,7 @@ section {
   display: flex;
   gap: 20px;
   padding: 20px 0;
-  border-bottom: 1px solid #44444e;
+  border-bottom: 1px solid #30303a;
 }
 
 .tech-number {
@@ -234,24 +261,27 @@ section {
 }
 
 .weekend-section {
-  background: var(--f1-white);
+  background: var(--f1-black);
 }
 
 .race-card {
-  background: var(--f1-grey);
+  background: var(--f1-dark);
+  color: var(--f1-silver);
   padding: 30px;
+  border: 1px solid #30303a;
   border-top: 5px solid var(--f1-red);
   border-radius: 8px;
-  transition: transform 0.3s;
+  transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .race-card:hover {
   transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(225, 6, 0, 0.2);
 }
 
 .race-day {
   background: var(--f1-red);
-  color: var(--f1-white);
+  color: var(--f1-text);
   padding: 6px 14px;
   font-weight: 700;
   font-size: 0.8rem;
@@ -262,12 +292,12 @@ section {
   font-size: 4.5rem;
   font-weight: 900;
   font-style: italic;
-  color: #d0d0d5;
+  color: #555563;
   line-height: 1.4;
 }
 
 .strategy-section {
-  background: var(--f1-grey);
+  background: #111118;
 }
 
 .strategy-item {
@@ -278,6 +308,11 @@ section {
 
 .strategy-item h3 {
   font-size: 1.3rem;
+  color: var(--f1-text);
+}
+
+.strategy-item p {
+  color: var(--f1-silver);
 }
 
 .strategy-image {
@@ -288,12 +323,17 @@ section {
 }
 
 .history-section {
-  background: var(--f1-red);
-  color: var(--f1-white);
+  background: linear-gradient(
+    135deg,
+    #900400,
+    #450000
+  );
+  color: var(--f1-text);
+  border-top: 3px solid var(--f1-red);
 }
 
 .history-section .eyebrow {
-  color: var(--f1-white);
+  color: var(--f1-text);
 }
 
 .history-year {
@@ -301,23 +341,26 @@ section {
   font-weight: 900;
   font-style: italic;
   line-height: 1.2;
+  color: var(--f1-text);
 }
 
 .history-description {
   max-width: 700px;
   line-height: 1.8;
   margin-bottom: 30px;
+  color: var(--f1-text);
 }
 
 .site-footer {
-  background: var(--f1-black);
-  color: var(--f1-white);
+  background: #08080c;
+  color: var(--f1-text);
   border-top: 4px solid var(--f1-red);
 }
 
 .site-footer a {
-  color: var(--f1-white);
+  color: var(--f1-text);
   text-decoration: none;
+  transition: color 0.3s;
 }
 
 .site-footer a:hover {
@@ -327,6 +370,114 @@ section {
 .site-footer p {
   color: var(--f1-silver);
   font-size: 0.9rem;
+}
+
+.site-footer small {
+  color: var(--f1-silver);
+}
+
+.footer-contact {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.footer-contact h3 {
+  color: var(--f1-text);
+  font-size: 1.2rem;
+  font-weight: 900;
+  font-style: italic;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.site-footer .footer-socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: var(--f1-dark);
+  border: 1px solid var(--f1-red);
+  border-radius: 5px;
+  color: var(--f1-silver);
+  font-size: 22px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.site-footer .footer-socials a:hover {
+  background: var(--f1-red);
+  color: var(--f1-text);
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(225, 6, 0, 0.4);
+}
+
+.bg-white,
+.bg-light {
+  background-color: var(--f1-dark) !important;
+}
+
+.text-white,
+.text-light {
+  color: var(--f1-text) !important;
+}
+
+.text-dark,
+.text-muted,
+.text-secondary {
+  color: var(--f1-silver) !important;
+}
+
+.card {
+  background-color: var(--f1-dark);
+  color: var(--f1-text);
+  border-color: #30303a;
+}
+
+.btn-outline-light {
+  color: var(--f1-text);
+  border-color: var(--f1-silver);
+}
+
+.btn-outline-light:hover {
+  background: var(--f1-grey);
+  color: var(--f1-text);
+  border-color: var(--f1-red);
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #ff4545;
+  outline-offset: 4px;
+}
+
+::selection {
+  background: var(--f1-red);
+  color: var(--f1-text);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--f1-black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #900400;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--f1-red);
 }
 
 @media (max-width: 768px) {
@@ -363,6 +514,20 @@ section {
   .stats-section p {
     font-size: 0.65rem;
   }
+
+  .race-card {
+    padding: 20px;
+  }
+
+  .footer-socials {
+    gap: 12px;
+  }
+
+  .site-footer .footer-socials a {
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -371,7 +536,7 @@ section {
   }
 
   * {
-    transition: none;
+    transition: none !important;
+    animation: none !important;
   }
 }
-
