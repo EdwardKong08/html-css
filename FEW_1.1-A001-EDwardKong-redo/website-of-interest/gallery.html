@@ -1,26 +1,103 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport width=device-width initial-scale=1.0">
-    <title>F1 Gallery</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formula 1 Gallery</title>
+    <link rel="stylesheet" href="custom.css">
 </head>
 <body>
 
-    <h1>Formula 1 Gallery</h1>
+    <header>
+        <h1>FORMULA 1 GALLERY</h1>
+        <p>Explore the World of Formula 1</p>
+    </header>
 
-    <a href="index.html">Home</a>
-    <a href="about.html">About F1</a>
-    <a href="teams.html">Teams</a>
-    <a href="drivers.html">Drivers</a>
-    <a href="gallery.html">Gallery</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About F1</a>
+        <a href="team.html">Teams</a>
+        <a href="drivers.html">Drivers</a>
+        <a href="gallery.html" class="active">Gallery</a>
+    </nav>
 
-    <hr>
+    <main>
 
-    <h2>Formula 1 Pictures</h2>
+        <section>
+            <h2>Formula 1 Racing Cars</h2>
 
+            <div class="gallery">
 
+                <div class="photo">
+                    <img src="car.jpg" alt="Ferrari">
+                    <p>Ferrari</p>
+                </div>
+
+                <div class="photo">
+                    <img src="mercedes.jpg" alt="Mercedes">
+                    <p>Mercedes</p>
+                </div>
+
+                <div class="photo">
+                    <img src="redbull.jpg" alt="Red Bull">
+                    <p>Red Bull Racing</p>
+                </div>
+
+                <div class="photo">
+                    <img src="mclaren.jpg" alt="McLaren">
+                    <p>McLaren</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Formula 1 Drivers</h2>
+
+            <div class="gallery">
+
+                <div class="photo">
+                    <img src="hamilton.jpg" alt="Hamilton">
+                    <p>Lewis Hamilton</p>
+                </div>
+
+                <div class="photo">
+                    <img src="verstappen.jpg" alt="Verstappen">
+                    <p>Max Verstappen</p>
+                </div>
+
+                <div class="photo">
+                    <img src="leclerc.jpg" alt="Leclerc">
+                    <p>Charles Leclerc</p>
+                </div>
+
+                <div class="photo">
+                    <img src="norris.jpg" alt="Norris">
+                    <p>Lando Norris</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Discover More</h2>
+
+            <p>Visit the official Formula 1 website
+            for more information, news and race results.</p>
+
+            <a href="https://www.formula1.com"
+               target="_blank" rel="noopener"
+               class="button">
+                Official F1 Website
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Formula 1 Website</p>
+    </footer>
 
 </body>
 </html>

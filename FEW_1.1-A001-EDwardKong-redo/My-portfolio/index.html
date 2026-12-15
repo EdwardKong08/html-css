@@ -1,48 +1,137 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport width=device-width initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
     <link rel="stylesheet" href="custom.css">
 </head>
 <body>
 
-    <h1>My Personal Portfolio</h1>
+    <header>
+        <h1>My Personal Portfolio</h1>
 
-    <a href="#about">About Me</a>
-    <a href="#education">Education</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#achievements">Achievements</a>
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#interests">Interests</a>
+            <a href="#achievements">Achievements</a>
+        </nav>
+    </header>
 
-    <hr>
+    <div class="container">
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>My name is Edward Kong Wei Ren.</p>
-        <p>I am a student.</p>
-    </section>
+        <section id="about">
+            <div class="about-text">
+                <h2>About Me</h2>
+                <h3>My name is Edward Kong Wei Ren.</h3>
+                <p>I am a student from Forward College.</p>
+                <p>I am currently learning software development.</p>
+            </div>
 
-    <section id="education">
-        <h2>Education</h2>
-        <p>I am currently studying software engineer.</p>
-    </section>
+            <img src="Me.jpg" alt="My profile picture"
+                 class="profile-picture">
+        </section>
 
-    <section id="skills">
-        <h2>My Skills</h2>
-        <p>HTML and CSS</p>
-    </section>
+        <section id="education">
+            <h2>Education</h2>
+            <h3>Forward College</h3>
+            <p>I am currently studying Software Engineering.</p>
+        </section>
 
-    <section id="projects">
-        <h2>My Projects</h2>
-        
-    </section>
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+            </ul>
+        </section>
 
-    <section id="achievements">
-        <h2>My Achievements</h2>
-       
-    </section>
+        <section id="interests">
+            <h2>My Interests</h2>
+
+            <div class="interest">
+                <img src="coding.jpg" alt="Coding"
+                     class="interest-picture">
+
+                <div>
+                    <h3>Coding</h3>
+                    <p>I enjoy learning programming and creating websites.</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="interest">
+                <img src="gaming.jpg" alt="Gaming"
+                     class="interest-picture">
+
+                <div>
+                    <h3>Gaming</h3>
+                    <p>I enjoy playing video games during my free time.</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="interest">
+                <img src="science.jpg" alt="Music"
+                     class="interest-picture">
+
+                <div>
+                    <h3>Science</h3>
+                    <p>I enjoy exploring physics, biology and quantum physics</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="achievements">
+            <h2>My Achievements</h2>
+
+            <div class="achievement">
+                <img src="record.jpg" alt="HTML"
+                     class="achievement-picture">
+
+                <div>
+                    <h3>Top 100 in Asia</h3>
+                    <p>I successfully reach top 100.</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="achievement">
+                <img src="trading.jpg" alt="CSS"
+                     class="achievement-picture">
+
+                <div>
+                    <h3>Earned First 10K</h3>
+                    <p>I earned my 10k through metatrader.</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="achievement">
+                <img src="rolex.jpg" alt="Portfolio"
+                     class="achievement-picture">
+
+                <div>
+                    <h3>First Rolex Watch</h3>
+                    <p>I bought my first rolex in 2024.</p>
+                </div>
+            </div>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Edward Kong Wei Ren</p>
+    </footer>
 
 </body>
 </html>

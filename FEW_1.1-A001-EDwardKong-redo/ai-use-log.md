@@ -1,6 +1,5 @@
 # AI-use log
-## Option 1: I did not use AI
-
-I did not use AI tools for this assessment.
+## Option 2: I used AI
+Used AI for the css for both website of interest and my portfolio.
 
 
